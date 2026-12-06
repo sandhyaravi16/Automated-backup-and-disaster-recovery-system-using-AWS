@@ -144,5 +144,5 @@ This project demonstrates how AWS Backup can be used to automate EC2 backups and
 
 https://drive.google.com/file/d/1UdJpmajJ5ZDpmg1iyNTmF5baxDyn5i9K/view?usp=sharing   
 
-**Sandhya M**
+
 
